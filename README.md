@@ -67,7 +67,6 @@ Frontend Developer | AI Enthusiast | Product Builder
 
 GitHub: https://github.com/olawale-20
 
-LinkedIn: https://linkedin.com/in/olawale-akingbade-87b265307
 
 ---
 
